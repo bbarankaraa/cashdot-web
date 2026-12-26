@@ -1,15 +1,32 @@
-# Cashdot: tanıtım sitesi
+# Cashdot web sitesi
 
-Next.js 15, TypeScript ve Framer Motion. Uygulamanın kendisi yandaki `../cashdot` klasöründe.
+Cashdot iPhone uygulamasının tanıtım sitesi. Next.js ve TypeScript ile yapıldı.
+
+## Çalıştırma
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000 (İngilizce), diğer diller /tr, /de, /es, /fr
-npm run build    # yayın için derleme
+npm run dev
 ```
 
-- `src/config/site.ts`: site adresi, App Store bağlantısı, iletişim ve gizlilik adresleri. `appStoreUrl` boşken düğmeler "Yakında App Store'da" yazar, boş iletişim ve gizlilik bağlantıları görünmez.
-- `src/config/content/`: bütün yazılar ve fiyatlar, dil başına bir dosya. Almanca, İspanyolca ve Fransızca sayfalar İngilizce ekran kayıtlarını kullanır, çünkü uygulama İngilizce ve Türkçe.
-- `public/media/en` ve `public/media/tr`: uygulamadan alınmış ekran kayıtları (`.mp4`) ve ilk kareleri (`.jpg`). Yenisini aynı adla koyman yeterli. `add.jpg` ve `calendar.jpg` girişteki canlandırmada "önce" ve "sonra" olarak da kullanılır.
-- `src/components/BackTapDemo.tsx`: girişteki arkaya dokunma canlandırması. Bu bir ekran kaydı değil, kodla çizilir.
-- `src/components/Language.tsx`: bayraklı dil menüsü ve ziyaretçiye kendi dilinde çıkan "devam edelim mi?" sorusu. Ülke Vercel'in bağlantı bilgisinden gelir; yerelde saat dilimi ve tarayıcı diline bakılır. Seçim tarayıcıda hatırlanır.
+Site http://localhost:3000 adresinde açılır.
+
+## Diller
+
+Site İngilizce açılır. Diğer diller: `/tr`, `/de`, `/es`, `/fr`.
+
+Ziyaretçinin ülkesine göre kendi dilinde devam etmek isteyip istemediği sorulur. Ülke bilgisi yalnızca site Vercel'deyken gelir. Kendi bilgisayarında saat dilimine ve tarayıcı diline bakılır.
+
+## Neyi nereden değiştiririm?
+
+- Yazılar ve fiyatlar: `src/config/content` (her dil için bir dosya)
+- Site adresi, App Store, iletişim ve gizlilik bağlantıları: `src/config/site.ts`
+- Uygulama videoları: `public/media/en` ve `public/media/tr` (yenisini aynı adla koy)
+
+App Store bağlantısı boşken düğmelerde "Yakında" yazar. Boş iletişim ve gizlilik bağlantıları sitede görünmez.
+
+Uygulama İngilizce ve Türkçe olduğu için Almanca, İspanyolca ve Fransızca sayfalarda İngilizce videolar kullanılır.
+
+## Yayınlama
+
+Vercel'de yeni proje aç ve bu depoyu seç. Ek ayar gerekmez. Adres belli olunca `src/config/site.ts` içindeki `url` alanına yaz.
