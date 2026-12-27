@@ -15,10 +15,10 @@ export const en = {
     { label: "Pricing", href: "#pricing" },
     { label: "FAQ", href: "#faq" },
   ],
-  cta: { store: "Download on the App Store", soon: "Coming soon to the App Store", how: "Set up Back Tap" },
+  cta: { store: "Download on the App Store", soon: "Coming soon to the App Store", how: "See how it works" },
   hero: {
-    title: "Tap twice.\nIt’s logged.",
-    sub: "Tap the back of your iPhone, answer four quick questions and carry on with your day. Cashdot keeps the month in view.",
+    title: "It was just a coffee.\nThen the month ended.",
+    sub: "A snack, a ride, another coffee. You barely notice them one by one, but they add up. Log them in Cashdot and see where your money goes before the month is over.",
     note: "Free to use. No sign-up, no ads.",
     demo: "Demo: two taps on the back of the iPhone open four questions, then the expense appears in the app.",
     saved: "Saved",
@@ -34,12 +34,12 @@ export const en = {
     label: "What Cashdot shows you",
     dots: {
       title: ["See the month in", "dots"],
-      text: "Each day is a dot, and it grows with what you spent. Tap one to see that day.",
+      text: "Each day is a dot, and it grows as the small stuff adds up. Tap one to see that day.",
       amounts: ["$6.75", "$62.40", "$247.25"],
     },
     where: {
-      title: ["Know", "where it went"],
-      text: "Categories are sorted from biggest to smallest and compared with the same point last month.",
+      title: ["Where did it", "all go?"],
+      text: "Here is the answer. Categories are sorted from biggest to smallest and compared with the same point last month.",
       percent: (n: number) => `${n}%`,
       category: "went to fun",
     },
@@ -49,7 +49,7 @@ export const en = {
     pro: "Pro",
     items: [
       { clip: "add", title: "Type the amount first.", text: "The keypad is ready when the sheet opens. Write “Flat white” and Coffee is picked for you.", align: "bottom", wide: true },
-      { clip: "budget", title: "Give the month a limit.", text: "See what is left every time you open the app.", align: "bottom", pro: true },
+      { clip: "budget", title: "Give the month a limit.", text: "See what is left every time you open the app, not when the month is over.", align: "bottom", pro: true },
       { clip: "search", title: "Find any expense.", text: "Search by title or category across every month.", align: "top" },
       { clip: "dark", title: "Light or dark.", text: "Follow the system or choose your own look.", align: "top", wide: true },
     ],
@@ -91,7 +91,7 @@ export const en = {
       { q: "Can I cancel the monthly plan?", a: "Yes, at any time in your App Store settings. The lifetime option is a single payment and never renews." },
     ],
   },
-  end: { title: "The next coffee\ntakes two taps.", rights: "All rights reserved.", privacy: "Privacy", contact: "Contact", footer: "Footer" },
+  end: { title: "End this month\nwithout a surprise.", rights: "All rights reserved.", privacy: "Privacy", contact: "Contact", footer: "Footer" },
 };
 
 export type Content = typeof en;

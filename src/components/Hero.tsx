@@ -37,7 +37,7 @@ export function Hero({ lang }: { lang: Lang }) {
       <motion.p className="hero-sub" {...fadeUp(0.35)}>{hero.sub}</motion.p>
       <motion.div className="hero-actions" {...fadeUp(0.5)}>
         <StoreButton lang={lang} />
-        <a href="#back-tap" className="btn btn-ghost">{cta.how}</a>
+        <a href="#month" className="btn btn-ghost">{cta.how}</a>
         <span className="hero-note">{hero.note}</span>
       </motion.div>
 

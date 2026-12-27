@@ -17,11 +17,11 @@ export const de: Content = {
     { label: "Preise", href: "#pricing" },
     { label: "Fragen", href: "#faq" },
   ],
-  cta: { store: "Im App Store laden", soon: "Bald im App Store", how: "So richtest du es ein" },
+  cta: { store: "Im App Store laden", soon: "Bald im App Store", how: "So funktioniert es" },
   hero: {
     ...en.hero,
-    title: "Zweimal tippen.\nSchon notiert.",
-    sub: "Tippe auf die Rückseite deines iPhones, beantworte vier kurze Fragen und mach weiter. Cashdot behält den Monat für dich im Blick.",
+    title: "Alles nur Kleinkram.\nBis Monatsende.",
+    sub: "Ein Kaffee, ein Snack, ein Taxi. Einzeln fällt es kaum auf, doch es summiert sich. Notiere es in Cashdot und sieh, wohin dein Geld geht, bevor der Monat vorbei ist.",
     note: "Kostenlos nutzbar. Keine Anmeldung, keine Werbung.",
     demo: "Demo: Zweimal Tippen auf die Rückseite des iPhones öffnet vier Fragen, danach erscheint die Ausgabe in der App.",
   },
@@ -29,12 +29,12 @@ export const de: Content = {
     label: "Was Cashdot dir zeigt",
     dots: {
       title: ["Sieh den Monat in", "Punkten"],
-      text: "Jeder Tag ist ein Punkt, der mit deinen Ausgaben wächst. Tippe darauf, um den Tag zu sehen.",
+      text: "Jeder Tag ist ein Punkt, der wächst, wenn sich Kleinigkeiten summieren. Tippe darauf, um den Tag zu sehen.",
       amounts: en.month.dots.amounts,
     },
     where: {
-      title: ["Wissen,", "wohin es ging"],
-      text: "Kategorien sind nach Größe sortiert und werden mit demselben Zeitpunkt im Vormonat verglichen.",
+      title: ["Wo ist das Geld", "geblieben?"],
+      text: "Hier ist die Antwort. Kategorien sind nach Größe sortiert und werden mit demselben Zeitpunkt im Vormonat verglichen.",
       percent: (n: number) => `${n}\u00a0%`,
       category: "für Freizeit",
     },
@@ -44,7 +44,7 @@ export const de: Content = {
     pro: "Pro",
     items: [
       { clip: "add", title: "Zuerst der Betrag.", text: "Die Zifferntasten sind sofort bereit. Schreib „Flat white“ und die Kategorie Kaffee wird für dich gewählt.", align: "bottom", wide: true },
-      { clip: "budget", title: "Setz dem Monat ein Limit.", text: "Sieh bei jedem Öffnen, was noch übrig ist.", align: "bottom", pro: true },
+      { clip: "budget", title: "Setz dem Monat ein Limit.", text: "Sieh bei jedem Öffnen, was noch übrig ist, und nicht erst am Monatsende.", align: "bottom", pro: true },
       { clip: "search", title: "Finde jede Ausgabe.", text: "Suche in allen Monaten nach Titel oder Kategorie.", align: "top" },
       { clip: "dark", title: "Hell oder dunkel.", text: "Folge dem System oder wähle selbst.", align: "top", wide: true },
     ],
@@ -86,5 +86,5 @@ export const de: Content = {
       { q: "Kann ich das Monatsabo kündigen?", a: "Ja, jederzeit in deinen App-Store-Einstellungen. Die Dauerversion ist eine einmalige Zahlung und verlängert sich nie." },
     ],
   },
-  end: { title: "Der nächste Kaffee:\nzweimal tippen.", rights: "Alle Rechte vorbehalten.", privacy: "Datenschutz", contact: "Kontakt", footer: "Fußzeile" },
+  end: { title: "Ein Monatsende\nohne Überraschung.", rights: "Alle Rechte vorbehalten.", privacy: "Datenschutz", contact: "Kontakt", footer: "Fußzeile" },
 };

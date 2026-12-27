@@ -17,11 +17,11 @@ export const es: Content = {
     { label: "Precios", href: "#pricing" },
     { label: "Preguntas", href: "#faq" },
   ],
-  cta: { store: "Descargar en el App Store", soon: "Muy pronto en el App Store", how: "Configurar Tocar atrás" },
+  cta: { store: "Descargar en el App Store", soon: "Muy pronto en el App Store", how: "Cómo funciona" },
   hero: {
     ...en.hero,
-    title: "Dos toques.\nGasto anotado.",
-    sub: "Toca la parte trasera de tu iPhone, responde cuatro preguntas rápidas y sigue con tu día. Cashdot mantiene el mes a la vista.",
+    title: "Eran gastos pequeños.\nHasta fin de mes.",
+    sub: "Un café, algo de picar, un taxi. Uno por uno casi no se notan, pero se van sumando. Anótalos en Cashdot y mira adónde va tu dinero antes de que acabe el mes.",
     note: "Uso gratuito. Sin registro y sin anuncios.",
     demo: "Demostración: dos toques en la parte trasera del iPhone abren cuatro preguntas y el gasto aparece en la app.",
   },
@@ -29,12 +29,12 @@ export const es: Content = {
     label: "Lo que te muestra Cashdot",
     dots: {
       title: ["Mira el mes en", "puntos"],
-      text: "Cada día es un punto que crece con lo que gastaste. Toca uno para ver ese día.",
+      text: "Cada día es un punto que crece a medida que se suman los gastos pequeños. Toca uno para ver ese día.",
       amounts: en.month.dots.amounts,
     },
     where: {
-      title: ["Descubre", "adónde se fue"],
-      text: "Las categorías van de mayor a menor y se comparan con el mismo momento del mes anterior.",
+      title: ["¿En qué se fue", "el dinero?"],
+      text: "Aquí está la respuesta. Las categorías van de mayor a menor y se comparan con el mismo momento del mes anterior.",
       percent: (n: number) => `${n}\u00a0%`,
       category: "se fue en ocio",
     },
@@ -44,7 +44,7 @@ export const es: Content = {
     pro: "Pro",
     items: [
       { clip: "add", title: "Primero, el importe.", text: "El teclado numérico está listo al abrir. Escribe «Flat white» y se elige la categoría de café por ti.", align: "bottom", wide: true },
-      { clip: "budget", title: "Ponle un límite al mes.", text: "Mira cuánto te queda cada vez que abres la app.", align: "bottom", pro: true },
+      { clip: "budget", title: "Ponle un límite al mes.", text: "Mira cuánto te queda cada vez que abres la app, no cuando ya acabó el mes.", align: "bottom", pro: true },
       { clip: "search", title: "Encuentra cualquier gasto.", text: "Busca por título o categoría en todos los meses.", align: "top" },
       { clip: "dark", title: "Claro u oscuro.", text: "Sigue al sistema o elige tu estilo.", align: "top", wide: true },
     ],
@@ -86,5 +86,5 @@ export const es: Content = {
       { q: "¿Puedo cancelar el plan mensual?", a: "Sí, cuando quieras, en los ajustes del App Store. La opción de por vida es un solo pago y nunca se renueva." },
     ],
   },
-  end: { title: "El próximo café,\nen dos toques.", rights: "Todos los derechos reservados.", privacy: "Privacidad", contact: "Contacto", footer: "Pie de página" },
+  end: { title: "Un fin de mes\nsin sorpresas.", rights: "Todos los derechos reservados.", privacy: "Privacidad", contact: "Contacto", footer: "Pie de página" },
 };

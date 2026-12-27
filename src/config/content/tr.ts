@@ -17,10 +17,10 @@ export const tr: Content = {
     { label: "Fiyatlar", href: "#pricing" },
     { label: "SSS", href: "#faq" },
   ],
-  cta: { store: "App Store’dan indir", soon: "Yakında App Store’da", how: "Arkaya Dokun’u kur" },
+  cta: { store: "App Store’dan indir", soon: "Yakında App Store’da", how: "Nasıl çalışır?" },
   hero: {
-    title: "İki kez dokun.\nKaydedildi bile.",
-    sub: "iPhone’unun arkasına dokun, dört kısa soruyu yanıtla, gününe devam et. Cashdot bütün ayı gözünün önünde tutar.",
+    title: "Küçük küçük harcadın.\nAy sonu şaşırdın.",
+    sub: "Bir kahve, bir atıştırmalık, bir taksi. Tek tek fark etmezsin ama hepsi birikir. Cashdot’a yaz, paranın nereye gittiğini ay bitmeden gör.",
     note: "Kullanımı ücretsiz. Üyelik yok, reklam yok.",
     demo: "Gösterim: iPhone’un arkasına iki dokunuş dört soruyu açar, ardından harcama uygulamada görünür.",
     saved: "Kaydedildi",
@@ -36,12 +36,12 @@ export const tr: Content = {
     label: "Cashdot ne gösterir",
     dots: {
       title: ["Ayı", "nokta nokta gör"],
-      text: "Her gün bir nokta; ne kadar harcadıysan o kadar büyür. O günü görmek için üstüne dokun.",
+      text: "Her gün bir nokta. Küçük harcamalar biriktikçe o günün noktası büyür. Ayrıntısını görmek için üstüne dokun.",
       amounts: ["₺54,00", "₺499,20", "₺1.978,00"],
     },
     where: {
-      title: ["Paran", "nereye gitti, bil"],
-      text: "Kategoriler büyükten küçüğe sıralanır ve geçen ayın aynı günüyle karşılaştırılır.",
+      title: ["Bu para", "nereye gitti?"],
+      text: "Cevabı burada. Kategoriler büyükten küçüğe sıralanır ve geçen ayın aynı günüyle karşılaştırılır.",
       percent: (n: number) => `%${n}`,
       category: "eğlenceye gitti",
     },
@@ -51,7 +51,7 @@ export const tr: Content = {
     pro: "Pro",
     items: [
       { clip: "add", title: "Önce tutarı yaz.", text: "Ekran açıldığında tuş takımı hazırdır. “Filtre kahve” yazınca Kahve kategorisi kendiliğinden seçilir.", align: "bottom", wide: true },
-      { clip: "budget", title: "Aya bir sınır koy.", text: "Uygulamayı her açtığında ne kaldığını gör.", align: "bottom", pro: true },
+      { clip: "budget", title: "Aya bir sınır koy.", text: "Ne kaldığını ay sonunda değil, uygulamayı her açtığında gör.", align: "bottom", pro: true },
       { clip: "search", title: "Harcamanı hemen bul.", text: "Bütün aylarda başlığa ya da kategoriye göre ara.", align: "top" },
       { clip: "dark", title: "Açık ya da koyu.", text: "Sistemi izlesin ya da görünümü sen seç.", align: "top", wide: true },
     ],
@@ -76,7 +76,7 @@ export const tr: Content = {
     sub: "Pro, önünü görmek isteyenler için. Aylık öde ya da bir kez.",
     plans: [
       { name: "Ücretsiz", price: "₺0", period: "", features: ["Sınırsız harcama", "Arkaya Dokun ve Siri", "Nokta takvimi", "Kategori dağılımı"] },
-      { name: "Pro aylık", price: "₺100", period: "ayda", features: ["Ücretsizdeki her şey", "Aylık bütçe", "Altı aylık eğilim ve ödeme dağılımı", "Kendi kategorilerin", "CSV olarak dışa aktarma"] },
+      { name: "Pro aylık", price: "₺99", period: "ayda", features: ["Ücretsizdeki her şey", "Aylık bütçe", "Altı aylık eğilim ve ödeme dağılımı", "Kendi kategorilerin", "CSV olarak dışa aktarma"] },
       { name: "Pro ömür boyu", price: "₺999", period: "bir kez", tag: "Abonelik yok", features: ["Pro aylıktaki her şey", "Tek ödeme, yenilenmez"] },
     ],
     note: "Türkiye fiyatları. App Store, bulunduğun ülkenin fiyatını gösterir. Ödemeleri Apple alır.",
@@ -93,5 +93,5 @@ export const tr: Content = {
       { q: "Aylık planı iptal edebilir miyim?", a: "Evet, App Store ayarlarından istediğin zaman. Ömür boyu seçeneği tek ödemedir ve yenilenmez." },
     ],
   },
-  end: { title: "Sıradaki kahve\niki dokunuş.", rights: "Tüm hakları saklıdır.", privacy: "Gizlilik", contact: "İletişim", footer: "Alt menü" },
+  end: { title: "Bu ay sonu\nşaşırma.", rights: "Tüm hakları saklıdır.", privacy: "Gizlilik", contact: "İletişim", footer: "Alt menü" },
 };

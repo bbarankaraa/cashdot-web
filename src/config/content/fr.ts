@@ -17,11 +17,11 @@ export const fr: Content = {
     { label: "Tarifs", href: "#pricing" },
     { label: "Questions", href: "#faq" },
   ],
-  cta: { store: "Télécharger dans l’App Store", soon: "Bientôt dans l’App Store", how: "Voir la configuration" },
+  cta: { store: "Télécharger dans l’App Store", soon: "Bientôt dans l’App Store", how: "Comment ça marche" },
   hero: {
     ...en.hero,
-    title: "Touchez deux fois.\nC’est noté.",
-    sub: "Touchez le dos de votre iPhone, répondez à quatre questions rapides et reprenez votre journée. Cashdot garde le mois sous vos yeux.",
+    title: "De petites dépenses.\nUne grosse surprise.",
+    sub: "Un café, un en-cas, un taxi. Une par une, on les remarque à peine, mais elles s’additionnent. Notez-les dans Cashdot et voyez où va votre argent avant la fin du mois.",
     note: "Utilisation gratuite. Sans inscription ni publicité.",
     demo: "Démonstration : deux touches au dos de l’iPhone ouvrent quatre questions, puis la dépense apparaît dans l’app.",
   },
@@ -29,12 +29,12 @@ export const fr: Content = {
     label: "Ce que Cashdot vous montre",
     dots: {
       title: ["Voyez le mois en", "points"],
-      text: "Chaque jour est un point qui grandit avec vos dépenses. Touchez-le pour voir ce jour.",
+      text: "Chaque jour est un point qui grandit quand les petites dépenses s’accumulent. Touchez-le pour voir ce jour.",
       amounts: en.month.dots.amounts,
     },
     where: {
-      title: ["Sachez", "où va l’argent"],
-      text: "Les catégories sont classées de la plus grande à la plus petite et comparées au même moment du mois dernier.",
+      title: ["Où est passé", "l’argent\u00a0?"],
+      text: "Voici la réponse. Les catégories sont classées de la plus grande à la plus petite et comparées au même moment du mois dernier.",
       percent: (n: number) => `${n}\u00a0%`,
       category: "pour les loisirs",
     },
@@ -44,7 +44,7 @@ export const fr: Content = {
     pro: "Pro",
     items: [
       { clip: "add", title: "Le montant d’abord.", text: "Le pavé numérique est prêt dès l’ouverture. Écrivez «\u00a0Flat white\u00a0» et la catégorie café est choisie pour vous.", align: "bottom", wide: true },
-      { clip: "budget", title: "Fixez une limite au mois.", text: "Voyez ce qu’il reste à chaque ouverture de l’app.", align: "bottom", pro: true },
+      { clip: "budget", title: "Fixez une limite au mois.", text: "Voyez ce qu’il reste à chaque ouverture de l’app, pas une fois le mois terminé.", align: "bottom", pro: true },
       { clip: "search", title: "Retrouvez chaque dépense.", text: "Cherchez par titre ou catégorie dans tous les mois.", align: "top" },
       { clip: "dark", title: "Clair ou sombre.", text: "Suivez le système ou choisissez votre style.", align: "top", wide: true },
     ],
@@ -86,5 +86,5 @@ export const fr: Content = {
       { q: "Puis-je annuler la formule mensuelle\u00a0?", a: "Oui, à tout moment dans les réglages de l’App Store. L’option à vie est un paiement unique, sans renouvellement." },
     ],
   },
-  end: { title: "Le prochain café\nen deux touches.", rights: "Tous droits réservés.", privacy: "Confidentialité", contact: "Contact", footer: "Pied de page" },
+  end: { title: "Une fin de mois\nsans surprise.", rights: "Tous droits réservés.", privacy: "Confidentialité", contact: "Contact", footer: "Pied de page" },
 };
